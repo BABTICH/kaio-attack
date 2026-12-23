@@ -10,7 +10,7 @@ AI-powered terminal tool for ethical hacking and pentesting, built on Kaioken.
 
 
 
-\## Planned features
+## Planned features
 
 
 
@@ -26,7 +26,7 @@ AI-powered terminal tool for ethical hacking and pentesting, built on Kaioken.
 
 
 
-\## Authorized use only
+## Authorized use only
 
 
 
@@ -34,7 +34,7 @@ Use Kaio-attack only on systems you own or have \*\*written permission\*\* to te
 
 
 
-\## License
+## License
 
 
 
@@ -48,7 +48,7 @@ Use Kaio-attack only on systems you own or have \*\*written permission\*\* to te
 
 
 
-\## Contributing
+## Contributing
 
 
 
@@ -56,9 +56,9 @@ Contributions will require signing a Contributor License Agreement (CLA).
 
 
 
-\## Author
+## Author
 
 
 
-\[@BABTICH](https://github.com/BABTICH)
+[@BABTICH](https://github.com/BABTICH)
 
