@@ -43,8 +43,6 @@
 
 ## Roadmap
 
-## Roadmap
-
 - [ ] **Phase 1:** Core CLI & Kaioken Integration
 - [ ] **Phase 2:** Scope Guardrails & Approval Flow
 - [ ] **Phase 3:** Reconnaissance Engine
