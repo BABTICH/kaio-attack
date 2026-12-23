@@ -1,64 +1,47 @@
-<img width="3365" height="624" alt="KAIO-attack-logo" src="https://github.com/user-attachments/assets/78e1e3bb-ba1e-4aad-bf80-6ccc2dcfb33d" />
+<div align="center">
+  <img width="3365" height="624" alt="KAIO-attack" src="https://github.com/user-attachments/assets/78e1e3bb-ba1e-4aad-bf80-6ccc2dcfb33d" />
 
+  **AI-powered terminal tool for ethical hacking and penetration testing, built on Kaioken.**
 
+  [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
+  [![Status: Pre-development](https://img.shields.io/badge/Status-Pre--development-orange.svg)](#status)
+</div>
 
-AI-powered terminal tool for ethical hacking and pentesting, built on Kaioken.
+---
 
+> [!NOTE]
+> **Coming soon.** Development has not started yet. Star or watch this repository to follow progress.
 
+## Overview
 
-> 🚧 \*\*Coming soon.\*\* Development has not started yet.
+**KAIO-attack** brings AI-assisted workflows to the terminal for authorized security assessments. Built on top of **Kaioken**, it is designed to streamline repetitive pentesting tasks while keeping the operator in control.
 
+## Planned Features
 
-
-## Planned features
-
-
-
-| Feature | Description |
-
+| Module | Capability |
 |---|---|
+| **Reconnaissance** | Enumerate authorized targets, open ports, and exposed services |
+| **Vulnerability Assessment** | Identify, correlate, and prioritize security weaknesses |
+| **Reporting** | Generate structured findings with actionable remediation steps |
 
-| Reconnaissance | Map authorized targets and their exposed services |
+## Authorized Use Only
 
-| Vulnerability assessment | Find and prioritize weaknesses |
-
-| Reporting | Produce clear findings with remediation advice |
-
-
-
-## Authorized use only
-
-
-
-Use Kaio-attack only on systems you own or have \*\*written permission\*\* to test. Testing systems without permission is illegal. The author is not responsible for misuse.
-
-
+> [!CAUTION]
+> Use **KAIO-attack** strictly on systems you own or have **explicit written authorization** to test. Unauthorized scanning, probing, or exploitation is illegal. The author assumes no liability for misuse or damage caused by this tool.
 
 ## License
 
+KAIO-attack is dual-licensed:
 
-
-| Use | Terms |
-
+| Tier | Terms |
 |---|---|
-
-| Open source | \[AGPL-3.0](LICENSE). If you distribute a modified version, or offer it to users over a network, you must share the source |
-
-| Commercial | For use without AGPL obligations, contact me for a commercial license |
-
-
+| **Open Source** | Licensed under [AGPL-3.0](LICENSE). If you distribute a modified version or offer it to users over a network, you must make the source code available under the same license. |
+| **Commercial** | For proprietary or commercial use without AGPL-3.0 obligations, contact the author for a commercial license. |
 
 ## Contributing
 
-
-
-Contributions will require signing a Contributor License Agreement (CLA).
-
-
+Contributions will be welcome once initial development begins. Please note that all contributors will be required to sign a **Contributor License Agreement (CLA)** before pull requests can be merged.
 
 ## Author
 
-
-
-[@BABTICH](https://github.com/BABTICH)
-
+Built and maintained by [@BABTICH](https://github.com/BABTICH).
