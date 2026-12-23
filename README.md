@@ -43,10 +43,15 @@
 
 ## Roadmap
 
-- [ ] Core CLI architecture and Kaioken integration
-- [ ] Reconnaissance module
-- [ ] Vulnerability assessment and correlation engine
-- [ ] Structured report generation (Markdown / JSON)
+## Roadmap
+
+- [ ] **Phase 1:** Core CLI & Kaioken Integration
+- [ ] **Phase 2:** Scope Guardrails & Approval Flow
+- [ ] **Phase 3:** Reconnaissance Engine
+- [ ] **Phase 4:** Vulnerability Assessment
+- [ ] **Phase 5:** Guided Verification Workflows
+- [ ] **Phase 6:** Automated Reporting
+- [ ] **Phase 7:** Plugin & Tool Ecosystem
 
 ## Authorized Use Only
 
