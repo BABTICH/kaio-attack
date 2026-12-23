@@ -1,5 +1,5 @@
-<div align="center">
-  <img width="3365" height="624" alt="KAIO-attack" src="https://github.com/user-attachments/assets/78e1e3bb-ba1e-4aad-bf80-6ccc2dcfb33d" />
+<img width="3456" height="1152" alt="Gemini_Generated_Image_2d47ee0aea27d80b" src="https://github.com/user-attachments/assets/09465da3-5bd7-4456-90c0-34e8871b8589" />
+
 
   **AI-powered terminal tool for ethical hacking and penetration testing, built on Kaioken.**
 
